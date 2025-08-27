@@ -1,0 +1,31 @@
+.teste{
+   /* transition-property: opacity;
+    transition-duration: 0.5s;
+    transition-timing-function:ease-in-out;
+    transition-delay: 0.5s; 
+
+
+    transition: opacity 0.5s ease-in-out .5s; */
+
+    width: 200px;
+    height: 200px;
+    background-color: blue;
+    position: absolute;
+    left: 0;
+    animation: moveRight 5s ease-in infinite;
+}
+
+.teste:hover{
+    opacity: .5;
+}
+
+@keyframes moveRight {
+    0%  {
+        left: 0;
+
+    }
+
+    100%{
+        left: calc(100% - 200px);
+    }
+}
